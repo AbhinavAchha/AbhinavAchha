@@ -138,69 +138,69 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="147.96300000000002"
+            width="147.445"
             height="8"
             fill="#00ADD8"
           /><rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="147.963"
+            x="147.445"
             y="0"
-            width="90.90899999999999"
+            width="90.87199999999999"
             height="8"
             fill="#3178c6"
           /><rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="238.872"
+            x="238.317"
             y="0"
-            width="10.064"
+            width="10.027"
             height="8"
             fill="#e38c00"
           /><rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="248.936"
+            x="248.344"
             y="0"
-            width="8.288"
+            width="8.214"
             height="8"
             fill="#f1e05a"
           /><rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="257.224"
+            x="256.558"
             y="0"
-            width="3.885"
+            width="3.9220000000000006"
             height="8"
             fill="#3572A5"
           /><rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="261.109"
+            x="260.48"
             y="0"
-            width="3.6630000000000003"
+            width="3.885"
             height="8"
             fill="#083fa1"
           /><rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="264.772"
+            x="264.365"
             y="0"
-            width="2.3680000000000003"
+            width="2.331"
             height="8"
             fill="#000080"
           /><rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="267.14"
+            x="266.696"
             y="0"
-            width="2.22"
+            width="2.2569999999999997"
             height="8"
             fill="#292929"
           /><rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="269.36"
+            x="268.953"
             y="0"
             width="2.072"
             height="8"
@@ -208,9 +208,9 @@
           /><rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="271.432"
+            x="271.025"
             y="0"
-            width="100.04799999999999"
+            width="100.12199999999999"
             height="8"
             fill="#858585"
           />
@@ -219,42 +219,42 @@
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#00ADD8" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Go - 39.99 %
+        Go - 39.85 %
       </text>
     </g><g transform="translate(182.5, 25)">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript - 24.57 %
+        TypeScript - 24.56 %
       </text>
     </g><g transform="translate(25, 50)">
       <circle cx="5" cy="6" r="5" fill="#e38c00" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        SQL - 2.72 %
+        SQL - 2.71 %
       </text>
     </g><g transform="translate(182.5, 50)">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript - 2.24 %
+        JavaScript - 2.22 %
       </text>
     </g><g transform="translate(25, 75)">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python - 1.05 %
+        Python - 1.06 %
       </text>
     </g><g transform="translate(182.5, 75)">
       <circle cx="5" cy="6" r="5" fill="#083fa1" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Markdown - 0.99 %
+        Markdown - 1.05 %
       </text>
     </g><g transform="translate(25, 100)">
       <circle cx="5" cy="6" r="5" fill="#000080" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Lua - 0.64 %
+        Lua - 0.63 %
       </text>
     </g><g transform="translate(182.5, 100)">
       <circle cx="5" cy="6" r="5" fill="#292929" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JSON - 0.60 %
+        JSON - 0.61 %
       </text>
     </g><g transform="translate(25, 125)">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
@@ -264,7 +264,7 @@
     </g><g transform="translate(182.5, 125)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Other - 27.04 %
+        Other - 27.06 %
       </text>
     </g>
   

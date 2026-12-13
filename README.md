@@ -63,7 +63,7 @@
 </div>
 
 <div align="center">
-  <sub><!-- stats-generated -->Generated: Week 49, 2026<!-- /stats-generated --></sub>
+  <sub><!-- stats-generated -->Generated: Week 50, 2026<!-- /stats-generated --></sub>
 </div>
 
 <br />
